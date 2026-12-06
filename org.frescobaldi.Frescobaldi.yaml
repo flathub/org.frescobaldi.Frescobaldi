@@ -61,8 +61,8 @@ modules:
       - pip install --no-build-isolation --prefix=/app .
     sources:
       - type: archive
-        url: https://github.com/frescobaldi/qpageview/releases/download/v1.0.5/qpageview-1.0.5.tar.gz
-        sha256: 78a74a7ea499cb5b1a6027c0f8e0e99f52820acbb8b1fe6fea8c502436942fc5
+        url: https://github.com/frescobaldi/qpageview/releases/download/v1.0.6/qpageview-1.0.6.tar.gz
+        sha256: be96f8b6071fb3bf82f3018c4391a8d4b52381196606e8a1b0a0c48187572ca1
         x-checker-data:
           type: json
           url: https://api.github.com/repos/frescobaldi/qpageview/releases/latest
